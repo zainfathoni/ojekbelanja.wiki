@@ -1,6 +1,4 @@
-# Conventions
-
-## CSS Measurement Units
+# CSS Measurement Units
 We are using different CSS units for different purposes.
 
 |Purpose|Unit|

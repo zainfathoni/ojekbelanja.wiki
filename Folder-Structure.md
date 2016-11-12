@@ -1,5 +1,3 @@
-# Ojek Belanja
-## Folder Structure
 The folder structure of this project is inspired by [an article in Medium](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1#.4eqobnjg4).
 Here is how we organize the project's source code files:
 ```
