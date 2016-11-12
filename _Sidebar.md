@@ -1,3 +1,6 @@
 * [Home](https://github.com/zainfathoni/ojekbelanja/wiki)
 * [Conventions](https://github.com/zainfathoni/ojekbelanja/wiki/Conventions)
     * [Folder Structure](https://github.com/zainfathoni/ojekbelanja/wiki/Folder-Structure)
+* [Design and Architecture](https://github.com/zainfathoni/ojekbelanja/wiki/Design-and-Architecture)
+    * [Modules](https://github.com/zainfathoni/ojekbelanja/wiki/Modules)
+    * [Data Structure](https://github.com/zainfathoni/ojekbelanja/wiki/Data-Structure)
