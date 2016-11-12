@@ -13,13 +13,12 @@
 ## CSS Measurement Units
 We are using different CSS units for different purposes.
 
-|Purpose|Unit|
-|-----|:---:|
-|Media Query|**em**|
-|Font Sizing|**rem**|
-|Box Sizing (Margin, Border, Padding, Content)|**rem**|
-|Box Sizing exceptions (e.g. Very thin border which doesn't need to adapt to font-size)|**px**|
-
+|Purpose|Unit|Reason|
+|-----|:---:|-----|
+|Media Query|**em**|**em**'s cross-browser compatibility in Media Query is better than **rem**'s|
+|Font Sizing|**rem**|By consistently using **rem** unit, any element in the application will automatically adjust based on _a single source of truth_, the `font-size` of the `html` element.|
+|Box Sizing (Margin, Border, Padding, Content)|**rem**|Same as above|
+|Box Sizing exceptions (e.g. Very thin border which doesn't need to adapt to font-size)|**px**|Even though most elements are expected to auto-adjust themselves, not all of them are. So some reasonable exceptions are acceptable.
 # React
 
 ## Import Statement
