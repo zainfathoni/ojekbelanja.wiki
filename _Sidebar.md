@@ -4,3 +4,4 @@
 * [Design and Architecture](https://github.com/zainfathoni/ojekbelanja/wiki/Design-and-Architecture)
     * [Modules](https://github.com/zainfathoni/ojekbelanja/wiki/Modules)
     * [Data Structure](https://github.com/zainfathoni/ojekbelanja/wiki/Data-Structure)
+* [Useful Resources](https://github.com/zainfathoni/ojekbelanja/wiki/Useful-Resources)
