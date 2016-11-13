@@ -2,6 +2,9 @@
 
 * [CSS](#css)
     * [CSS Measurement Units](#css-measurement-units)
+    * [Organizing CSS](#organizing-css)
+        * [SMACSS Methodology](#smacss-methodology)
+        * [Property Grouping](#property-grouping)
 * [React](#react)
     * [Import Statement](#import-statement)
         * [Import Grouping](#import-grouping)
@@ -21,6 +24,12 @@ We are using different CSS units for different purposes.
 |Box Sizing exceptions (e.g. Very thin border which doesn't need to adapt to font-size)|**px**|Even though most elements are expected to auto-adjust themselves, not all of them are. So some reasonable exceptions are acceptable.
 
 ## Organizing CSS
+
+Well, since React doesn't specifically endorse a single standard for styling, there is a vast amount of options for [Styling in React](http://andrewhfarmer.com/how-to-style-react/).
+
+### SMACSS Methodology
+
+Let's try to implement [SMACSS](https://smacss.com/) to make our CSS more modular & understandable.
 
 ### Property Grouping
 
