@@ -19,6 +19,38 @@ We are using different CSS units for different purposes.
 |Font Sizing|**rem**|By consistently using **rem** unit, any element in the application will automatically adjust based on _a single source of truth_, the `font-size` of the `html` element.|
 |Box Sizing (Margin, Border, Padding, Content)|**rem**|Same as above|
 |Box Sizing exceptions (e.g. Very thin border which doesn't need to adapt to font-size)|**px**|Even though most elements are expected to auto-adjust themselves, not all of them are. So some reasonable exceptions are acceptable.
+
+## Organizing CSS
+
+### Property Grouping
+
+Group CSS Properties based on [CSS Reference](http://www.w3schools.com/cssref/) in w3schools.com.
+
+```css
+.Button {
+  /* Color */
+  color: #FFFFFF;
+  /* Background & Border */
+  background-color: #673AB7;
+  border: .125rem solid #673AB7;
+  border-radius: .25rem;
+  /* Basic Box */
+  padding: .625rem 1rem;
+  width: 100%;
+  /* Text */
+  text-align: center;
+  /* Font */
+  font-size: 1rem;
+  /* Animation */
+  transition: 0.1s;
+}
+
+.Button:focus {
+  /* Basic UI */
+  outline: 0;
+}
+```
+
 # React
 
 ## Import Statement
