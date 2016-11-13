@@ -5,6 +5,7 @@
     * [Organizing CSS](#organizing-css)
         * [SMACSS Methodology](#smacss-methodology)
         * [Property Grouping](#property-grouping)
+        * [CSS Commenting](#css-commenting)
 * [React](#react)
     * [Import Statement](#import-statement)
         * [Import Grouping](#import-grouping)
@@ -59,6 +60,15 @@ Group CSS Properties based on [CSS Reference](http://www.w3schools.com/cssref/) 
   outline: 0;
 }
 ```
+
+### CSS Commenting
+
+There are 3 types of comments in CSS:
+|Type|Purpose|Convention|Example|
+|:---:|-----|:---:|:---:|
+|Filename|To identify the CSS source files after bundled by Webpack|_triple asterisks_|`/*** Filename.css ***/`|
+|Rules Category|Categorizing CSS Rules based on [SMACSS Categorizing](https://smacss.com/book/categorizing)|_double asterisks_|`/** Base **/`|
+|Properties Group|Grouping CSS properties based on our [Property Grouping](#property-grouping) convention|_single asterisk_|`/* Background & Border */`|
 
 # React
 
