@@ -64,6 +64,7 @@ Group CSS Properties based on [CSS Reference](http://www.w3schools.com/cssref/) 
 ### CSS Commenting
 
 There are 3 types of comments in CSS:
+
 |Type|Purpose|Convention|Example|
 |:---:|-----|:---:|:---:|
 |Filename|To identify the CSS source files after bundled by Webpack|_triple asterisks_|`/*** Filename.css ***/`|
