@@ -43,7 +43,7 @@ Group CSS Properties based on [CSS Reference](http://www.w3schools.com/cssref/) 
 .Button {
   /* Color */
   color: #FFFFFF;
-  /* Background & Border */
+  /* Background & Borders */
   background-color: #673AB7;
   border: .125rem solid #673AB7;
   border-radius: .25rem;
@@ -52,7 +52,7 @@ Group CSS Properties based on [CSS Reference](http://www.w3schools.com/cssref/) 
   width: 100%;
   /* Text */
   text-align: center;
-  /* Font */
+  /* Fonts */
   font-size: 1rem;
   /* Animation */
   transition: 0.1s;
