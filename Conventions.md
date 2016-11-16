@@ -6,6 +6,9 @@
         * [SMACSS Methodology](#smacss-methodology)
         * [Property Grouping](#property-grouping)
         * [CSS Commenting](#css-commenting)
+* [JavaScript](#javascript)
+    * [Syntax Preferences](#syntax-preference)
+        * [Array & Object Declaration](#array-&-object-declaration)
 * [React](#react)
     * [Import Statement](#import-statement)
         * [Import Grouping](#import-grouping)
@@ -70,6 +73,29 @@ There are 3 types of comments in CSS:
 |Filename|To identify the CSS source files after bundled by Webpack|_triple asterisks_|`/*** Filename.css ***/`|
 |Rules Category|Categorizing CSS Rules based on [SMACSS Categorizing](https://smacss.com/book/categorizing)|_double asterisks_|`/** Base **/`|
 |Properties Group|Grouping CSS properties based on our [Property Grouping](#property-grouping) convention. This type of commenting might seems overwhelming & such a waste of time. But I believe that it could enhance our way of thinking in CSS, especially in our early learning phase.|_single asterisk_|`/* Background & Border */`|
+
+# JavaScript
+
+## Syntax Preferences
+
+### Array & Object Declaration
+Always provide a **trailling comma** at the last item of Array/Object declaration. While it is still a valid JavaScript syntax, we could gain an advantage from this. 
+By consistently doing this, we won't find any **'meaningless' lines of Git diff** (due to trailling comma changes) anymore.
+```js
+var obj = {
+  prop1: "val1",
+  prop2: "val2",
+  prop3: "val3",  // Always provide a trailling comma here
+}
+
+var arr = [
+  "val1",
+  "val2",
+  "val3",         // Always provide a trailling comma here
+]
+```
+
+### JSON
 
 # React
 
