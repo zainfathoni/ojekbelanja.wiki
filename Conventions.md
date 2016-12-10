@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [CSS](#css)
+    * [Inspirations](#inspirations)
     * [CSS Measurement Units](#css-measurement-units)
     * [Organizing CSS](#organizing-css)
         * [SMACSS Methodology](#smacss-methodology)
@@ -16,6 +17,15 @@
     * [Typechecking](#typechecking)
 
 # CSS
+
+## Inspirations
+
+Get inspired from these CSS Guides:
+
+- [x] [CSS Architecture](https://github.com/jareware/css-architecture/blob/master/README.md)
+- [ ] [Trello CSS Guide](https://gist.github.com/bobbygrace/9e961e8982f42eb91b80)
+- [ ] [Scss-Styleguide with BEM, OOCSS & SMACSS](http://timhartmann.net/frontend-development/scss-styleguide-with-bem-oocss-smacss/)
+- [ ] [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml)
 
 ## CSS Measurement Units
 We are using different CSS units for different purposes.
