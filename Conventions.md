@@ -27,6 +27,7 @@ Get inspired from these CSS Guides:
 - [ ] [Scss-Styleguide with BEM, OOCSS & SMACSS](http://timhartmann.net/frontend-development/scss-styleguide-with-bem-oocss-smacss/)
 - [ ] [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.xml)
 - [ ] [Obsessive CSS Code Formatting: Organization, Comments, and Signatures](https://perishablepress.com/obsessive-css-code-formatting-organization-comments-and-signatures/)
+- [ ] [Frontend Guidelines Questionnaire](https://github.com/bradfrost/frontend-guidelines-questionnaire)
 
 ## CSS Measurement Units
 We are using different CSS units for different purposes.
