@@ -153,4 +153,4 @@ Please refer to React's official documentation for [Typechecking With PropTypes]
 2. **Mandatory/Optional Checking**: Use `isRequired` properly, based on the Component usages of the props.
 3. **Deep Checking**: Exstensive use of `array`, `arrayOf()`, `object`, `objectOf()`, `instanceOf()`, and `shape` is highly encouraged.
 4. **Prefer Enumerables**: If enumerables type is possible to be used for a particular props, `oneOf()` or `oneOftype()` is preferred than a generic object such as `number`, `string`, or `object`.
-5. Emply [**Default Prop Values**](https://facebook.github.io/react/docs/typechecking-with-proptypes.html#default-prop-values) wherever it is relevant.
+5. Define [**Default Prop Values**](https://facebook.github.io/react/docs/typechecking-with-proptypes.html#default-prop-values) wherever it is relevant.
